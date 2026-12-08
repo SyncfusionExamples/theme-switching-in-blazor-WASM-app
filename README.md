@@ -12,34 +12,37 @@ This repository contains a sample Blazor WebAssembly application demonstrating h
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet)
-- [Visual Studio Code](https://code.visualstudio.com/) with the [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension
-- A supported browser such as Microsoft Edge, Google Chrome, Firefox, or Safari
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Run the sample in Visual Studio Code
+## How to run the project
 
-1. Open the project folder in Visual Studio Code.
-2. Install the recommended extensions if prompted.
-3. Open the integrated terminal (`Ctrl + ~`).
-4. Restore NuGet packages:
+**Visual Studio 2026**:
 
-   ```bash
-   dotnet restore
-   ```
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorApp.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-5. Build the project:
+**Visual Studio Code**:
 
-   ```bash
-   dotnet build
-   ```
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorApp.csproj` file is located.
+* Restore the project dependencies:
 
-6. Run the application:
+```bash
+dotnet restore
+```
 
-   ```bash
-   dotnet run
-   ```
+* Run the application:
 
-7. Open the URL shown in the terminal. The local port may vary depending on your environment and launch profile.
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## References
 
